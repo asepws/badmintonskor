@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Informasi sistem skor digital modern. Uji Coba Sistem Skor Badminton di Turnamen Badminton PB. Mantap 21 Jilid 2">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://turnamen-pbmantap21.asepws.my.id/">
+  <meta property="og:title" content="Informasi Seputar Sistem Skor Digital Pertandingan Badminton">
+  <meta property="og:description" content="Informasi sistem skor digital modern. Uji Coba Sistem Skor Badminton di Turnamen Badminton PB. Mantap 21 Jilid 2">
+  <meta property="og:image" content="https://turnamen-pbmantap21.asepws.my.id/images/badmintonskorv2-landscape1mp.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+
+  <!-- Preview untuk Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sistem Skor Digital Pertandingan Badminton v2">
+  <meta name="twitter:description" content="Informasi sistem skor digital modern. Uji Coba Sistem Skor Badminton di Turnamen Badminton PB. Mantap 21 Jilid 2">
+  <meta name="twitter:image" content="https://turnamen-pbmantap21.asepws.my.id/images/badmintonskorv2-landscape1mp.jpg">
+  
+  <link rel="apple-touch-icon" sizes="180x180" href="images/faviconskor/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/faviconskor/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/faviconskor/favicon-16x16.png">
+  <link rel="manifest" href="images/faviconskor/site.webmanifest">
+  
+  <title>SkorBadminton v.2 — Sistem Skor Digital & Turnamen</title>
+  <link rel="stylesheet" href="lightbox.css?v-2">
+  
+</head>
+<body>
+
+  <div class="bg-wrapper" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <a href="./" class="nav-brand">
+      <img src="images/logo-pbmantap21-circle.png" alt="Logo PB. Mantap 21" class="nav-logo" onerror="this.style.display='none'">
+      <span>PB. MANTAP 21</span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Buka Menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="nav-menu" id="nav-menu">
+      <a href="./" class="nav-link">Home</a>
+      <a href="turnamen" class="nav-link">Turnamen</a>
+      <a href="skorbadminton" class="nav-link active">SkorBadminton</a>
+      
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="badge-top">SISTEM SKOR DIGITAL BADMINTON&bull; V.2</div>
+      <h1>
+        Aplikasi <span class="highlight-gold">Skor Badminton</span><br>
+        <span class="highlight-green">Live &amp; Terintegrasi</span>
+      </h1>
+      <p>Ajang Turnamen Internal Badminton se.RW.21 yang diselenggarkan oleh Tim Badminton RW 21, menjadi awal ujicoba penggunaan Aplikasi Skor Badminton v2, yg pada versi awal dibuat pada masa pandemi ke 2, mulai dikembangkan dan perbarui dengan kondisi terkini.<br><br> 
+        Solusi papan skor digital untuk pertandingan bulutangkis harian maupun turnamen resmi.
+        Dilengkapi tampilan layar TV/monitor, kontrol jarak jauh via HP (Remote), tampilan penonton
+        real-time, serta manajemen jadwal dan klasemen otomatis.
+      </p>
+      <div class="hero-actions">
+        <a href="turnamen" class="cta-btn btn-primary">&#127942; Lihat Klasemen &amp; Jadwal Live</a>
+        <a href="./" class="cta-btn btn-secondary">&larr; Kembali ke Home</a>
+      </div>
+    </section>
+
+    <!-- Fitur Utama -->
+    <h2 class="section-title">&#127992; Fitur Utama Aplikasi</h2>
+    <section class="feature-grid">
+      <article class="card">
+        <div class=""><img src="https://turnamen-pbmantap21.asepws.my.id/images/badmintonskorv2-landscape1mp.jpg" onclick="openLightbox('images/badmintonskorv2-landscape1mp.jpg', 'Sistem Skor Badminton v.2')" style="width:100%;cursor:pointer;border-radius:8px;"></div>
+        
+      </article>
+      <article class="card">
+        <div class="card-icon">&#128250;</div>
+        <h3>Papan Skor TV / Layar Besar</h3>
+        <p>Tampilan kontras tinggi yang nyaman dilihat dari jauh di layar TV, proyektor, maupun HP mode <em>fullscreen landscape</em>.</p>
+      </article>
+      
+      <article class="card">
+        <div class="card-icon">&#128241;</div>
+        <h3>Remote Control dari HP</h3>
+        <p>Wasit atau operator dapat menambah skor, <em>undo</em>, menukar posisi tim/lapangan, hingga memulai partai langsung dari smartphone via WebSocket.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">&#9889;</div>
+        <h3>Sinkronisasi Real-Time</h3>
+        <p>Setiap perubahan poin di papan skor otomatis tersiarkan ke layar Live Skor penonton tanpa perlu memuat ulang halaman.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon">&#128190;</div>
+        <h3>Backup &amp; Arsip Lokal Server</h3>
+        <p>Riwayat pertandingan dan data turnamen dapat dicadangkan (backup) dan dipulihkan (restore) langsung dari folder arsip server maupun file JSON.</p>
+      </article>
+    </section>
+
+    <!-- Fitur Turnamen -->
+    <h2 class="section-title">&#127942; Fitur Manajemen Turnamen</h2>
+    <section class="tournament-box">
+      <p style="color:#cbd5e1; line-height:1.6;">
+        Seluruh alur turnamen — dari pembagian grup hingga laporan akhir — terhubung langsung antara
+        halaman panitia, papan skor TV, dan halaman publik GitHub Pages.
+      </p>
+      <ul class="tournament-list">
+        <li>
+          <span class="check">&#10003;</span>
+          <span><strong>Klasemen Otomatis &amp; Dinamis:</strong> Mendukung banyak grup sekaligus dengan aturan urutan prioritas (Menang, Selisih Poin, Poin Masuk, &amp; Head-to-Head).</span>
+        </li>
+        <li>
+          <span class="check">&#10003;</span>
+          <span><strong>Jadwal &amp; Kirim ke Papan Skor:</strong> Panitia cukup memilih partai dari jadwal untuk langsung menampilkan nama pasangan di TV dan Remote.</span>
+        </li>
+        <li>
+          <span class="check">&#10003;</span>
+          <span><strong>Mode Publik &amp; Admin (PIN):</strong> Halaman manajemen aman dengan kunci PIN panitia agar data pertandingan hanya dapat diubah oleh petugas.</span>
+        </li>
+        <li>
+          <span class="check">&#10003;</span>
+          <span><strong>Export Laporan Excel (.xlsx):</strong> Rekap seluruh klasemen grup dan jadwal pertandingan dapat diunduh langsung dalam format Excel rapi.</span>
+        </li>
+        <li>
+          <span class="check">&#10003;</span>
+          <span><strong>Sinkronisasi Cloud &amp; GitHub Pages:</strong> Hasil skor otomatis dikirim ke GitHub Pages dan Google Apps Script agar penonton bisa memantau dari HP masing-masing.</span>
+        </li>
+        <li>
+          <span class="check">&#10003;</span>
+          <span><strong>Siap Multi-Turnamen:</strong> Dirancang untuk mendukung banyak event sekaligus dalam file data terpisah tanpa saling menimpa.</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Alur Penggunaan -->
+    <h2 class="section-title">&#9881;&#65039; Cara Kerja Singkat</h2>
+    <section class="steps-grid">
+      <div class="step-card">
+        <span class="step-num">LANGKAH 1</span>
+        <h4>Pilih Jadwal Partai</h4>
+        <p>Panitia membuka menu Turnamen, masuk Mode Admin, lalu memilih partai yang akan bertanding.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">LANGKAH 2</span>
+        <h4>Kendalikan Skor Live</h4>
+        <p>Skor dijalankan melalui Remote HP dan langsung tampil serempak di layar TV serta Live Skor penonton.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">LANGKAH 3</span>
+        <h4>Klasemen &amp; Cloud Update</h4>
+        <p>Setelah pertandingan selesai, skor otomatis masuk ke klasemen dan disinkronkan ke halaman publik.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Kontak & Informasi -->
+    <h2 class="section-title">&#128222; Kontak &amp; Informasi</h2>
+    <section class="contact-box">
+      <div class="contact-info">
+        <h3>Butuh Sistem SkorBadminton untuk Event Anda?</h3>
+        <p>
+          Email: <strong>asepws@gmail.com</strong> &bull;
+          WhatsApp: <strong>+62 822-6003-3375</strong><br>
+          <small style="color:#94a3b8;">ID Pengembang: asepws</small>
+        </p>
+      </div>
+      <div class="contact-actions">
+        <a href="https://wa.me/6282260033375" target="_blank" rel="noopener" class="cta-btn btn-wa">
+          &#128172; WhatsApp
+        </a>
+        <a href="mailto:asepws@gmail.com" class="cta-btn btn-email">
+          &#9993;&#65039; Kirim Email
+        </a>
+      </div>
+    </section>
+  
+  <footer class="site-footer">
+    &copy; 2026 Asep WS &bull; Sistem Skor Digital SkorBadminton v.2
+  </footer>
+
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <span class="lightbox-close">&times;</span>
+    <img id="lightbox-img" class="lightbox-content" src="" alt="Preview">
+    <p id="lightbox-caption" class="lightbox-caption"></p>
+  </div>
+  
+  <script>
+    const navToggle = document.getElementById('nav-toggle');
+    const navMenu = document.getElementById('nav-menu');
+
+    navToggle.addEventListener('click', function () {
+      const isOpen = navMenu.classList.toggle('open');
+      navToggle.classList.toggle('active', isOpen);
+      navToggle.setAttribute('aria-expanded', isOpen);
+    });
+
+    document.querySelectorAll('.nav-link').forEach(function (link) {
+      link.addEventListener('click', function () {
+        navMenu.classList.remove('open');
+        navToggle.classList.remove('active');
+        navToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  </script>
+<script>
+  function openLightbox(src, caption) {
+    document.getElementById('lightbox-img').src = src;
+    document.getElementById('lightbox-caption').textContent = caption;
+    document.getElementById('lightbox').classList.add('active');
+  }
+
+  function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('active');
+  }
+</script>
+  
+</body>
+</html>
