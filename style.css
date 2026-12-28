@@ -11,6 +11,11 @@
       color: #f8fafc;
       background-color: #06131f;
       scroll-behavior: smooth;
+      background-image: linear-gradient(rgba(11, 15, 25, 0.78), rgba(11, 15, 25, 0.85)), url("./images/asepws-arena-live.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
     }
 
     body {
